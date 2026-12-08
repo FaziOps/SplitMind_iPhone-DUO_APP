@@ -68,7 +68,6 @@ Use a paid-tier key so prompts are not used for training. The in-app disclosure 
 
 ## Trying the features
 
-
 | What | How |
 |---|---|
 | Dual pane (FR-1) | iPhone Duo simulator, or any window 600pt or wider |
