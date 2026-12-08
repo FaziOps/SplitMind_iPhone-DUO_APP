@@ -106,6 +106,7 @@ lib/
 └── main.dart
 ```
 
+
 **Data flow.** The reader turns a selection into a `Highlight` and sends `ReaderBloc` events to `ActiveWorkspaceBloc` (the Mediator). `AiNotesBloc` observes the mediator, calls `GenerateSynthesisUseCase`, which calls `NotesRepository`, which calls `BackendProxyDataSource` (`POST /v1/synthesize`), then caches the result in Hive. Neither pane imports the other.
 
 **Design decisions that differ from the PRD's sample code:**
